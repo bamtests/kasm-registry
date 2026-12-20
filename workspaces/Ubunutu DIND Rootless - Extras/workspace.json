@@ -23,6 +23,8 @@
     "amd64"
   ],
   "compatibility": [
-    "1.14.x"
+    "1.19.0",
+    "1.19.0-rolling-weekly",
+    "1.19.0-rolling-daily"
   ]
 }
